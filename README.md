@@ -48,6 +48,3 @@ To run verification scripts for the business rules engine:
 ```bash
 npx tsx src/utils/testRules.ts
 ```
-# health-insurance-distribution-demo
-# health-insurance-distribution-demo
-# health-insurance-distribution-demo
